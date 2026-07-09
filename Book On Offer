@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+  <html>
+  <head>
+      <title>Books on Offer</title>
+  </head>
+  <body>
+
+      <table border="3">
+          <caption>Table 1: Books on Offer</caption>
+
+          <tr>
+              <th>Author Number</th>
+              <th>Book Author</th>
+              <th>Book Title</th>
+              <th>Book ISBN Number</th>
+              <th>Textbook Cover Page</th>
+          </tr>
+
+          <tr>
+              <td rowspan="2">11P778</td>
+              <td rowspan="2">Rebecca</td>
+              <td>Web Design</td>
+              <td>B34618</td>
+              <td>
+                  <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=100&h=150&fit=crop" alt="Web Design Cover" width="100">
+              </td>
+          </tr>
+
+          <tr>
+              <td>Data Structures</td>
+              <td>GZP00138</td>
+              <td>
+                  <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=100&h=150&fit=crop" alt="Data structure cover" width="100">
+              </td>
+          </tr>
+
+          <tr>
+              <td>79484</td>
+              <td>Nathaniel</td>
+              <td>MC1</td>
+              <td>B7710462</td>
+              <td>
+                  <img src="https://images.unsplash.com/photo-1507842217343-583f20270319?w=100&h=150&fit=crop" alt="MC1 Cover" width="100">
+              </td>
+          </tr>
+
+          <tr>
+              <td>PH32R</td>
+              <td>Paul</td>
+              <td colspan="2">Data Analytics HHL023</td>
+              <td>
+                  <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=100&h=150&fit=crop" alt="Data Analytics Cover" width="100">
+              </td>
+          </tr>
+
+      </table>
+
+      <h2>Web Browsers and Search Engines</h2>
+
+      <table border="3">
+          <tr>
+              <th>Browser</th>
+              <th>Browser Logo</th>
+              <th>Search Engine</th>
+              <th>Search Engine Logo</th>
+          </tr>
+
+          <tr>
+              <td>Google Chrome</td>
+              <td><img src="https://www.google.com/chrome/static/images/chrome-logo.svg" alt="Chrome Logo" width="50"></td>
+              <td>Google</td>
+              <td><img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="Google Logo" width="50"></td>
+          </tr>
+
+          <tr>
+              <td>Mozilla Firefox</td>
+              <td><img src="https://www.mozilla.org/media/img/firefox/favicon.ico" alt="Firefox Logo" width="50"></td>
+              <td>Bing</td>
+              <td><img src="https://www.bing.com/sa/simg/bing_p_rr4.png" alt="Bing Logo" width="50"></td>
+          </tr>
+
+          <tr>
+              <td>Microsoft Edge</td>
+              <td><img src="https://c.s-microsoft.com/favicon.ico?v2" alt="Edge Logo" width="50"></td>
+              <td>Yahoo</td>
+              <td><img src="https://s.yimg.com/cv/apd/ma/ylogo3.png" alt="Yahoo Logo" width="50"></td>
+          </tr>
+
+          <tr>
+              <td>Opera</td>
+              <td><img src="https://www.opera.com/favicon.ico" alt="Opera Logo" width="50"></td>
+              <td>DuckDuckGo</td>
+              <td><img src="https://duckduckgo.com/favicon.ico" alt="DuckDuckGo Logo" width="50"></td>
+          </tr>
+      </table>
+
+  </body>
+  </html>
